@@ -36,5 +36,6 @@ Run the [release action](https://github.com/eclipse/kuksa.val.services/actions/w
 
 * Generate automated release notes (select previous release as reference)
 * Add short summary on top
+* Set as "pre-release" and publish
 
 # Contact project manager and ask for approval to publish the release
