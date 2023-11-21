@@ -31,6 +31,10 @@ Use the form `X.Y.Z`
 # Create pre-relase
 
 Run the [release action](https://github.com/eclipse/kuksa.val.services/actions/workflows/release.yml).
-Then update release as needed with description.
+
+## Update Release notes
+
+* Generate automated release notes (select previous release as reference)
+* Add short summary on top
 
 # Contact project manager and ask for approval to publish the release
