@@ -35,3 +35,14 @@ A possible solution is select something else as base dor the Dockerfile, like
 ... if you use bookworm.
 
 A better solution would be to let the Dockerfile build seat service, not a script outside
+
+## ENV variables
+
+The scripts expects some env variables to be set, otherwise it reverts to some god-forsaken version
+
+```
+ 2093  export USE_DAPR=0
+ 2097  export GRPC_ENABLE_FORK_SUPPORT=false
+ 2108  export SEAT_TAG=prerelease
+ 2109  export HVAC_TAG=prerelease
+```
