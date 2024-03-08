@@ -30,6 +30,13 @@ Use the form `X.Y.Z`
 
 # Create pre-release
 
+## Check content
+
+Check that content is similar to:
+
+![image](https://github.com/eclipse/kuksa.val.services/assets/30996601/8c7d5aeb-5cd1-4efb-9294-afb4ea87decf)
+
+
 ## Update Release notes
 
 * Generate automated release notes (select previous release as reference)
