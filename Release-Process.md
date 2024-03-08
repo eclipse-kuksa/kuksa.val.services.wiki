@@ -28,15 +28,7 @@ Use the form `X.Y.Z`
 
 # Trigger docker containers for that version (currently 4 builds)
 
-# Create pre-relase
-
-Run the [release action](https://github.com/eclipse/kuksa.val.services/actions/workflows/release.yml).
-
-## Check content
-
-Check that content is similar to:
-
-![image](https://github.com/eclipse/kuksa.val.services/assets/30996601/8c7d5aeb-5cd1-4efb-9294-afb4ea87decf)
+# Create pre-release
 
 ## Update Release notes
 
